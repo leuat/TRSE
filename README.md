@@ -10,15 +10,14 @@ Read more at [Turbo Racal SE Hompage](http://www.turborascal.com).
 ## Repository
 Turbo Rascal Syntax Error full repo 
 - C++
-- Qt
+- Qt 6
 
 ## Prepare
 First, clone this repo to a TRSE directory.
 
 ### Linux
-(note that these should be upgraded to qt6. need to find a clean linux computer to test on, probably just qt6 and qt6-base)
-- apt-get install qt5base5-dev qt5-qmake qtdeclarative5-dev mesa-common-dev
-
+- apt install qt6base6-dev qt6-qmake qtdeclarative6-dev mesa-common-dev
+- Debian: apt install build-essential qmake6 qt6-base-dev qt6-declarative-dev qt6-svg-dev mesa-common-dev
 On windows/macos, you need to download and install the qt libraries, msvc, xcode etc:
 
 ### Windows
@@ -30,10 +29,10 @@ On windows/macos, you need to download and install the qt libraries, msvc, xcode
 - download the Qt framework from https://www.qt.io/download. Install the latest framework of Qt6 (desktop application).
 
 ### ARM chromebook/ARM computers
-- sudo apt install qtbase5-dev qt5-qmake qtbase5-dev-tools qtdeclarative5-dev
+- sudo apt install qtbase6-dev qt6-qmake qtbase6-dev-tools qtdeclarative6-dev
 
 ## Compiling
-- qmake TRSE.pro
+- qmake6 TRSE.pro
 - make -j8
 
 ## Lua issues
